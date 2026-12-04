@@ -29,7 +29,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="宇宙に浮かぶ金の輪と光の三角形、Tesseraのタイトル">
 <meta name="twitter:card" content="summary_large_image">
-<!-- When the game is live on Google Play: add "installUrl" and "sameAs" with its store link below. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,6 +45,8 @@
   "inLanguage": ["ja", "en", "ko", "es", "fr", "de", "it", "pt", "tr"],
   "contentRating": "PEGI 3",
   "isFamilyFriendly": true,
+  "installUrl": "https://play.google.com/store/apps/details?id=com.audio.tessera",
+  "sameAs": ["https://play.google.com/store/apps/details?id=com.audio.tessera"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
   "author": { "@type": "Organization", "name": "YerlitAS Labs", "url": "https://yerlitaslabs.github.io/", "email": "yerlitaslabs@gmail.com" },
   "publisher": { "@type": "Organization", "name": "YerlitAS Labs", "url": "https://yerlitaslabs.github.io/" }
@@ -75,6 +76,7 @@
   li { margin: 4px 0; }
   a { color: var(--accent); }
   .soon { color: var(--muted); font-size: 14px; }
+  .play { display: inline-block; padding: 12px 26px; margin: 4px 0 6px; border-radius: 999px; font-weight: 700; text-decoration: none; background: #ffd873; color: #141414; }
   nav.lang { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 40px 0 8px; }
   nav.lang b { font-weight: 600; }
   footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
@@ -96,7 +98,8 @@
   <h1>TESSERA</h1>
   <div class="tag">光を紡ぐ者</div>
   <p class="lead"><strong>Tesseraは、Android向けの光と鏡の穏やかなパズルです。</strong>鏡を回し、光線を分け、色を混ぜて、すべてのソケットを光らせましょう。解いた盤面はひとつずつステンドグラスになります。制限時間なし、ライフなし、購入するものもありません。</p>
-  <p class="soon">まもなくGoogle Playに登場 · 日本語を含む9言語に対応</p>
+  <p><a class="play" href="https://play.google.com/store/apps/details?id=com.audio.tessera&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpage">Google Playで手に入れよう</a></p>
+  <p class="soon">無料 · 日本語を含む9言語に対応</p>
   <section id="demo" aria-label="遊べるデモ">
     <p class="d-goal"></p>
     <div class="d-board"><canvas width="340" height="340"></canvas></div>

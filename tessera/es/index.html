@@ -29,7 +29,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="El triángulo de luz en un anillo de oro, en el espacio, con el título Tessera">
 <meta name="twitter:card" content="summary_large_image">
-<!-- When the game is live on Google Play: add "installUrl" and "sameAs" with its store link below. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,6 +45,8 @@
   "inLanguage": ["es", "en", "tr", "de", "fr", "pt", "it", "ja", "ko"],
   "contentRating": "PEGI 3",
   "isFamilyFriendly": true,
+  "installUrl": "https://play.google.com/store/apps/details?id=com.audio.tessera",
+  "sameAs": ["https://play.google.com/store/apps/details?id=com.audio.tessera"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "author": { "@type": "Organization", "name": "YerlitAS Labs", "url": "https://yerlitaslabs.github.io/", "email": "yerlitaslabs@gmail.com" },
   "publisher": { "@type": "Organization", "name": "YerlitAS Labs", "url": "https://yerlitaslabs.github.io/" }
@@ -75,6 +76,7 @@
   li { margin: 4px 0; }
   a { color: var(--accent); }
   .soon { color: var(--muted); font-size: 14px; }
+  .play { display: inline-block; padding: 12px 26px; margin: 4px 0 6px; border-radius: 999px; font-weight: 700; text-decoration: none; background: #ffd873; color: #141414; }
   nav.lang { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 40px 0 8px; }
   nav.lang b { font-weight: 600; }
   footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
@@ -98,7 +100,8 @@
   <p class="lead"><strong>Tessera es un puzle tranquilo de luz y espejos para Android.</strong> Gira espejos, divide haces y
     funde colores hasta que todos los receptores brillen, y mira cómo cada tablero resuelto se convierte en un vitral. Sin
     reloj, sin vidas, nada que comprar.</p>
-  <p class="soon">Próximamente en Google Play · en 9 idiomas, también en español</p>
+  <p><a class="play" href="https://play.google.com/store/apps/details?id=com.audio.tessera&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpage">Disponible en Google Play</a></p>
+  <p class="soon">Gratis · en 9 idiomas, también en español</p>
   <section id="demo" aria-label="Demo jugable">
     <p class="d-goal"></p>
     <div class="d-board"><canvas width="340" height="340"></canvas></div>

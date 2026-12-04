@@ -5,7 +5,7 @@
  */
 (function () {
   'use strict';
-  var PLAY_LINK = '';
+  var PLAY_LINK = 'https://play.google.com/store/apps/details?id=com.audio.tessera&referrer=utm_source%3Dsite%26utm_medium%3Ddemo';
   var T = {
     en: { goal: 'Try it: bring the light to the galaxy in 3 turns', hint: 'Tap a mirror to turn it', status: 'Turns {n} · fewest 3', perfect: 'Perfect! Three stars', solved: 'Circuit complete in {n} turns. The fewest is 3', again: 'Play again', soon: '1,000 levels are coming to Google Play', play: 'Play 1,000 levels on Google Play', mirror: 'Mirror {n}' },
     tr: { goal: 'Dene: ışığı 3 döndürmede gökadaya ulaştır', hint: 'Döndürmek için aynaya dokun', status: 'Döndürme {n} · en az 3', perfect: 'Kusursuz! Üç yıldız', solved: 'Devre {n} döndürmede tamamlandı. En azı 3', again: 'Tekrar oyna', soon: "1000 seviye yakında Google Play'de", play: "1000 seviyeyi Google Play'de oyna", mirror: 'Ayna {n}' },

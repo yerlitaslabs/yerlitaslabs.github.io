@@ -29,7 +29,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="우주에 떠 있는 금빛 고리와 빛의 삼각형, Tessera 제목">
 <meta name="twitter:card" content="summary_large_image">
-<!-- When the game is live on Google Play: add "installUrl" and "sameAs" with its store link below. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,6 +45,8 @@
   "inLanguage": ["ko", "en", "ja", "es", "fr", "de", "it", "pt", "tr"],
   "contentRating": "PEGI 3",
   "isFamilyFriendly": true,
+  "installUrl": "https://play.google.com/store/apps/details?id=com.audio.tessera",
+  "sameAs": ["https://play.google.com/store/apps/details?id=com.audio.tessera"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
   "author": { "@type": "Organization", "name": "YerlitAS Labs", "url": "https://yerlitaslabs.github.io/", "email": "yerlitaslabs@gmail.com" },
   "publisher": { "@type": "Organization", "name": "YerlitAS Labs", "url": "https://yerlitaslabs.github.io/" }
@@ -75,6 +76,7 @@
   li { margin: 4px 0; }
   a { color: var(--accent); }
   .soon { color: var(--muted); font-size: 14px; }
+  .play { display: inline-block; padding: 12px 26px; margin: 4px 0 6px; border-radius: 999px; font-weight: 700; text-decoration: none; background: #ffd873; color: #141414; }
   nav.lang { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 40px 0 8px; }
   nav.lang b { font-weight: 600; }
   footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
@@ -97,7 +99,8 @@
   <div class="tag">빛을 엮는 자</div>
   <p class="lead"><strong>Tessera는 Android용 빛과 거울의 차분한 퍼즐이에요.</strong> 거울을 돌리고, 광선을 나누고, 색을 섞어
     모든 소켓을 밝히세요. 풀어 낸 보드는 하나하나 스테인드글라스가 돼요. 제한 시간도, 목숨도, 살 것도 없어요.</p>
-  <p class="soon">곧 Google Play에서 만나요 · 한국어를 포함한 9개 언어 지원</p>
+  <p><a class="play" href="https://play.google.com/store/apps/details?id=com.audio.tessera&amp;referrer=utm_source%3Dsite%26utm_medium%3Dpage">Google Play에서 다운로드</a></p>
+  <p class="soon">무료 · 한국어를 포함한 9개 언어 지원</p>
   <section id="demo" aria-label="플레이 가능한 데모">
     <p class="d-goal"></p>
     <div class="d-board"><canvas width="340" height="340"></canvas></div>
